@@ -1,0 +1,7 @@
+This starter project contains original example source code.
+
+JUCE is fetched separately from its upstream repository by CMake. JUCE has its own license terms.
+Review the applicable JUCE license and all dependency licenses before distributing a compiled product.
+
+The names of historical synthesizers in this project are descriptive references only.
+This project is not affiliated with or endorsed by their manufacturers.
